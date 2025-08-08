@@ -1,0 +1,11 @@
+C:\Users\ADMIN\Downloads\Demo_ASM_FINAL_DO-DANG-DUONG\bin\Debug\ámdba.exe.config
+C:\Users\ADMIN\Downloads\Demo_ASM_FINAL_DO-DANG-DUONG\bin\Debug\ámdba.exe
+C:\Users\ADMIN\Downloads\Demo_ASM_FINAL_DO-DANG-DUONG\bin\Debug\ámdba.pdb
+C:\Users\ADMIN\Downloads\Demo_ASM_FINAL_DO-DANG-DUONG\obj\Debug\ASM-Demo.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Downloads\Demo_ASM_FINAL_DO-DANG-DUONG\obj\Debug\ámdba.exe.config
+C:\Users\ADMIN\Downloads\Demo_ASM_FINAL_DO-DANG-DUONG\obj\Debug\ámdba.Form1.resources
+C:\Users\ADMIN\Downloads\Demo_ASM_FINAL_DO-DANG-DUONG\obj\Debug\ámdba.Properties.Resources.resources
+C:\Users\ADMIN\Downloads\Demo_ASM_FINAL_DO-DANG-DUONG\obj\Debug\ASM-Demo.csproj.GenerateResource.cache
+C:\Users\ADMIN\Downloads\Demo_ASM_FINAL_DO-DANG-DUONG\obj\Debug\ASM-Demo.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Downloads\Demo_ASM_FINAL_DO-DANG-DUONG\obj\Debug\ámdba.exe
+C:\Users\ADMIN\Downloads\Demo_ASM_FINAL_DO-DANG-DUONG\obj\Debug\ámdba.pdb
